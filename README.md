@@ -29,5 +29,5 @@ A simple React Native weather app built with **Expo** that shows real-time weath
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/weather-app.git
-   cd weather-app
+   git clone https://github.com/YOUR_USERNAME/WeatherApp.git
+   cd WeatherApp
